@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Management</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./employee-management.css">
+  </head>
+  <body>
+    <div class="container">
+      <div id="management" style="min-width: 900px;">
+        <h1 class="rounded-top text-center p-4 text-white">
+          👥 Quản lý nhân viên
+        </h1>
+        <form id="form-management" class="p-4">
+          <h2>Thêm Nhân Viên Mới</h2>
+          <label for="fullname" class="form-label">Họ và Tên*</label>
+          <input
+            class="form-control"
+            type="text"
+            placeholder="Nhập họ và tên"
+            id="fullname"
+          />
+
+          <label for="dob" class="form-label">Ngày Sinh*</label>
+          <input class="form-control" type="date" id="dob" />
+
+          <label for="email" class="form-label">Email*</label>
+          <input class="form-control" type="text" id="email" />
+
+          <label for="address" class="form-label">Địa Chỉ*</label>
+          <input class="form-control" type="text" id="address" />
+          <div class="d-grid gap-2">
+            <button class="btn btn-success mt-3" type="submit">
+              ➕ Thêm nhân viên
+            </button>
+          </div>
+        </form>
+
+        <div id="list-employee" class="p-4">
+          <h2>Danh Sách Nhân Viên</h2>
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>HỌ VÀ TÊN</th>
+                <th>NGÀY SINH</th>
+                <th>EMAIL</th>
+                <th>ĐỊA CHỈ</th>
+                <th>THAO TÁC</th>
+              </tr>
+            </thead>
+            <tbody id="employeeTable">
+              
+            </tbody>
+          </table>
+        </div>
+        <footer class="p-3 text-center">
+          <p style="margin: 0;">Tổng số nhân viên: <strong id="total" style="color: #43a047;">0</strong></p>
+        </footer>
+      </div>
+    </div>
+
+
+    <script src="./employee-management.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+      integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+      integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

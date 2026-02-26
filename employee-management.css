@@ -1,0 +1,31 @@
+#management {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#management h1 {
+  background-color: #43a047;
+  font-size: 30px;
+}
+
+#form-management,
+footer {
+  background-color: #f1f8e9;
+}
+
+#form-management h2 {
+  font-weight: 600;
+  color: #43a047;
+}
+
+#list-employee h2 {
+  font-weight: 600;
+  color: #43a047;
+}
+
+table thead tr {
+  background-color: #43a047;
+  color: white;
+}
